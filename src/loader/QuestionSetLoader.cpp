@@ -75,6 +75,7 @@ bool QuestionSetLoader::LoadFromFile(
 
 		questionSet = loadedQuestionSet;
 	}
+
 	catch (const nlohmann::json::exception& e)
 	{
 		error = e.what();
